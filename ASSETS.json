@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "part_size_bytes": 6291456,
+  "assets": [
+    {
+      "path": "main-code/data/datasets/NaNs_GS_LF_isomeric_SMILES_dedup_odor_filtered.csv",
+      "size": 2334407,
+      "sha256": "b2d5ea14cf601d25ae84dd6c52b06967475768741c81b578e9d0ed6a9afda2ee"
+    },
+    {
+      "path": "main-code/data/datasets/full_1237_ORs_logits.pt",
+      "size": 29006429,
+      "sha256": "b49a9f25d8f87a3185cb44b1f7cb25ffe76930c2c30f0661df05c36b31fc1e00",
+      "parts": [
+        {
+          "path": "main-code/data/datasets/full_1237_ORs_logits.pt.part001",
+          "size": 6291456,
+          "sha256": "8e0b995cd9fdbe50bc80d517b8fe6e9d5133edae6edb8bcbb5a8e625b6f10b93"
+        },
+        {
+          "path": "main-code/data/datasets/full_1237_ORs_logits.pt.part002",
+          "size": 6291456,
+          "sha256": "dd7b694bff70e27d35523b74546c43454de3bf58469cd1575914be0eee7d4ef9"
+        },
+        {
+          "path": "main-code/data/datasets/full_1237_ORs_logits.pt.part003",
+          "size": 6291456,
+          "sha256": "7a32970ff30f94c9e31715f5aa502eb4594558537361a563544efd1c8533ea5b"
+        },
+        {
+          "path": "main-code/data/datasets/full_1237_ORs_logits.pt.part004",
+          "size": 6291456,
+          "sha256": "8d2bf031346828070fec899010363441f319786821fe77d5f998c6cf9bf67346"
+        },
+        {
+          "path": "main-code/data/datasets/full_1237_ORs_logits.pt.part005",
+          "size": 3840605,
+          "sha256": "38f2802710dce26b04ed10bc40b2644a2bd6e21cf718d7adf1750d8200b5d25b"
+        }
+      ]
+    },
+    {
+      "path": "main-code/runs/three_d/gslf_3d_features.csv",
+      "size": 4763363,
+      "sha256": "604fb770c4c12c1e763d895d5478a8da3f043112980699e1d66b3ffaae0b20f8"
+    },
+    {
+      "path": "img/framework_overview.png",
+      "size": 497376,
+      "sha256": "c80702a0c1af538eaa49ea639480f87609da0010252b2cdeaf45c38773f92316"
+    },
+    {
+      "path": "img/biological_motivation.png",
+      "size": 660911,
+      "sha256": "736c1715315f78a0e4bc08f3ee330d487405564ebdafc1fb87923517a55ccb59"
+    },
+    {
+      "path": "main-code/data/splits/chemical_cluster_split.json",
+      "size": 213235,
+      "sha256": "fc246f88dbd9d7edb6d760b61df977ada45d12bd31ef80d5566d2106a7fdc395"
+    },
+    {
+      "path": "img/chemical_family_delta.png",
+      "size": 134712,
+      "sha256": "80c739c45e7713b5670dacd631de0e5035698641d9f541f4698d38a95c22f4fa"
+    },
+    {
+      "path": "main-code/data/configures/chemical_families.json",
+      "size": 6092,
+      "sha256": "f848e06f1aa4a1044331d7d31478025fea7e35954b42fc2bea94bda4efe99b1f"
+    },
+    {
+      "path": "main-code/data/calibration_inputs.npz",
+      "size": 27860,
+      "sha256": "9ae3aade8e98815af90553733423066a4df9ead8788273264c4bb5f69c5390f3"
+    },
+    {
+      "path": "main-code/data/receptor_analysis_inputs.npz",
+      "size": 17875,
+      "sha256": "b377f1db09dc4d99493ce8ee6a59bb168adab491d216d3df1a2aaa88c0d948cc"
+    },
+    {
+      "path": "main-code/data/analysis_predictions.npz",
+      "size": 5214372,
+      "sha256": "1bb87d38247e5fe36905e52b45803eff66d934bff2bd7fce569fade8b0b11207"
+    },
+    {
+      "path": "main-code/data/configures/analyses.json",
+      "size": 7108,
+      "sha256": "d0bde8d35faadd8ff528ebfbc45a73b98357ae5e55baf7581de81cc3516ca0f0"
+    }
+  ]
+}

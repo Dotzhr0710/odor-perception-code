@@ -1,0 +1,169 @@
+{
+  "seeds": [
+    7,
+    32,
+    42,
+    63
+  ],
+  "receptor": {
+    "ranking_permutations": 199,
+    "preference_permutations": 99,
+    "molecule_permutation_seed": 11243,
+    "folds": 5
+  },
+  "geometry": {
+    "morgan_radius": 2,
+    "morgan_bits": 2048,
+    "use_chirality": true,
+    "similarity_bins": 3
+  },
+  "label_frequency": {
+    "low_max": 45,
+    "medium_max": 100
+  },
+  "metric": "observed two-class labels; macro ROC-AUC; trapezoidal PR-AUC; population SD",
+  "assets": {
+    "receptor_analysis": {
+      "path": "data/receptor_analysis_inputs.npz",
+      "sha256": "b377f1db09dc4d99493ce8ee6a59bb168adab491d216d3df1a2aaa88c0d948cc"
+    },
+    "analysis_predictions": {
+      "path": "data/analysis_predictions.npz",
+      "sha256": "1bb87d38247e5fe36905e52b45803eff66d934bff2bd7fce569fade8b0b11207"
+    }
+  },
+  "provenance": {
+    "source_predictions": [
+      {
+        "split": "random",
+        "model": "careor",
+        "seed": 7,
+        "archive": "main101_summary.zip",
+        "member": "raw/random/frozen_true_101/seed_7/predictions.npz",
+        "member_sha256": "2e18bea8481e6f343372d6e450e2f250681379a89a63e0e2f08860136a264a85"
+      },
+      {
+        "split": "random",
+        "model": "careor",
+        "seed": 32,
+        "archive": "main101_summary.zip",
+        "member": "raw/random/frozen_true_101/seed_32/predictions.npz",
+        "member_sha256": "80cb12bf6b2ed872662a616502ea4dc62328be407e12a889310e54a1f13f91c3"
+      },
+      {
+        "split": "random",
+        "model": "careor",
+        "seed": 42,
+        "archive": "main101_summary.zip",
+        "member": "raw/random/frozen_true_101/seed_42/predictions.npz",
+        "member_sha256": "042bcfb9719aa540a8cfea9414973cd5b5bf4ab92642a418d3e13d04d78008fb"
+      },
+      {
+        "split": "random",
+        "model": "careor",
+        "seed": 63,
+        "archive": "main101_summary.zip",
+        "member": "raw/random/frozen_true_101/seed_63/predictions.npz",
+        "member_sha256": "b473c2aa7688a00e5423aaa08555dd4b090a8e26693caf407027d1d96b2338d3"
+      },
+      {
+        "split": "random",
+        "model": "mpnn_pom",
+        "seed": 7,
+        "archive": "pom-1014-formal-20261014T001438Z-d188c2-test-20261014T002940Z-7eb426.zip",
+        "member": "runs/pom-1014-formal-20261014T001438Z-d188c2/test/seed_7/attempt_20261014T002248Z-d296ff/test_predictions.npz",
+        "member_sha256": "8b8d29883ccb8e26a5ecc6bf5af577775efcbb95c9848ce7c40b1337203a1ca8"
+      },
+      {
+        "split": "random",
+        "model": "mpnn_pom",
+        "seed": 32,
+        "archive": "pom-1014-formal-20261014T001438Z-d188c2-test-20261014T002940Z-7eb426.zip",
+        "member": "runs/pom-1014-formal-20261014T001438Z-d188c2/test/seed_32/attempt_20261014T002248Z-755c18/test_predictions.npz",
+        "member_sha256": "42fddd477e63b4ffdc93a71896e582d747bd57041d9ca6160a18329141485ad9"
+      },
+      {
+        "split": "random",
+        "model": "mpnn_pom",
+        "seed": 42,
+        "archive": "pom-1014-formal-20261014T001438Z-d188c2-test-20261014T002940Z-7eb426.zip",
+        "member": "runs/pom-1014-formal-20261014T001438Z-d188c2/test/seed_42/attempt_20261014T002256Z-7563b6/test_predictions.npz",
+        "member_sha256": "e6e2d79e8e77cab3c7dd9b9429601d1d21aef66ca3cb0e0d60a17b3d1f2e4630"
+      },
+      {
+        "split": "random",
+        "model": "mpnn_pom",
+        "seed": 63,
+        "archive": "pom-1014-formal-20261014T001438Z-d188c2-test-20261014T002940Z-7eb426.zip",
+        "member": "runs/pom-1014-formal-20261014T001438Z-d188c2/test/seed_63/attempt_20261014T002256Z-bf6ccc/test_predictions.npz",
+        "member_sha256": "a82794a78d6fdda1ba3c0b2b11530215d8ce4ba9a2b3a8cf77ebbd672a022967"
+      },
+      {
+        "split": "chemical_cluster",
+        "model": "careor",
+        "seed": 7,
+        "archive": "main101_summary.zip",
+        "member": "raw/c0/frozen_true_101/seed_7/predictions.npz",
+        "member_sha256": "702bb411fa45a7479489eb6a6a4a84cb44144158b2f50de7319c90bae0ed004c"
+      },
+      {
+        "split": "chemical_cluster",
+        "model": "careor",
+        "seed": 32,
+        "archive": "main101_summary.zip",
+        "member": "raw/c0/frozen_true_101/seed_32/predictions.npz",
+        "member_sha256": "14678a48610584ff1cd5a0eb2c330171aae1abf4fe75511275c9fd34707a5a37"
+      },
+      {
+        "split": "chemical_cluster",
+        "model": "careor",
+        "seed": 42,
+        "archive": "main101_summary.zip",
+        "member": "raw/c0/frozen_true_101/seed_42/predictions.npz",
+        "member_sha256": "e43744a392048862ea3bdca4b7db6ba08af7ec7bd0b83c96103c1bb0a4ab90fa"
+      },
+      {
+        "split": "chemical_cluster",
+        "model": "careor",
+        "seed": 63,
+        "archive": "main101_summary.zip",
+        "member": "raw/c0/frozen_true_101/seed_63/predictions.npz",
+        "member_sha256": "03f35083a30198d3ecbbf1eb20efe684754904cbb2db737b750e6a1a4b8256ad"
+      },
+      {
+        "split": "chemical_cluster",
+        "model": "mpnn_pom",
+        "seed": 7,
+        "archive": "chemical-pom-1115-formal-20261113T205709Z-ab8ee2-archive-20261113T220835Z.zip",
+        "member": "runs/chemical-pom-1115-formal-20261113T205709Z-ab8ee2/test_workers/mpnn_pom__seed_7/attempt_20261113T220732Z_e52145/test_predictions.npz",
+        "member_sha256": "6b3262cd15891d042b9b14b0b8ea77fcaa395ddc34dc351ba506d040fea8dcea"
+      },
+      {
+        "split": "chemical_cluster",
+        "model": "mpnn_pom",
+        "seed": 32,
+        "archive": "chemical-pom-1115-formal-20261113T205709Z-ab8ee2-archive-20261113T220835Z.zip",
+        "member": "runs/chemical-pom-1115-formal-20261113T205709Z-ab8ee2/test_workers/mpnn_pom__seed_32/attempt_20261113T220740Z_594dbd/test_predictions.npz",
+        "member_sha256": "3a3cc4ea41f5ec38a0a732277a7dd082a6928eb7d325d660b95e3c78636fbe6c"
+      },
+      {
+        "split": "chemical_cluster",
+        "model": "mpnn_pom",
+        "seed": 42,
+        "archive": "chemical-pom-1115-formal-20261113T205709Z-ab8ee2-archive-20261113T220835Z.zip",
+        "member": "runs/chemical-pom-1115-formal-20261113T205709Z-ab8ee2/test_workers/mpnn_pom__seed_42/attempt_20261113T220747Z_b2cbf8/test_predictions.npz",
+        "member_sha256": "7fd3b822cd587e174a241f29859225c9b546841cdb5522d56f3e0e6c47768af6"
+      },
+      {
+        "split": "chemical_cluster",
+        "model": "mpnn_pom",
+        "seed": 63,
+        "archive": "chemical-pom-1115-formal-20261113T205709Z-ab8ee2-archive-20261113T220835Z.zip",
+        "member": "runs/chemical-pom-1115-formal-20261113T205709Z-ab8ee2/test_workers/mpnn_pom__seed_63/attempt_20261113T220754Z_4bbef4/test_predictions.npz",
+        "member_sha256": "31efc2c29d793aedf9405c8570309c07a7aa602f7b5b5e181f5f1da428d294ff"
+      }
+    ],
+    "gcn_per_label_source_sha256": "0fde8909fbc83032e6d8ad2b89ee8212e5b377d22045d1af4f2be1d27a2a7816",
+    "m2or_source_sha256": "0fc8e788cda3db0ee9824fb72ebbb9c5e0936cb9b09f1ff1b1e2314779e8c0fb"
+  }
+}
